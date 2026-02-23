@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CommunityHub - Level Up Your Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 22H22L12 2Z" fill="var(--dark)"/>
+                    <path d="M12 10L6 22H18L12 10Z" fill="var(--bg)"/>
+                </svg>
+                CommunityHub
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Groups</a></li>
+                <li><a href="#">Events</a></li>
+                <li><a href="#">Trending</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="search-box">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" id="search-input" placeholder="Search communities...">
+                </div>
+                <button class="btn btn-dark trigger-modal">Join</button>
+                <div class="mobile-menu-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--dark)" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="hero" class="hero-grid">
+            <div class="hero-left">
+                <h1 class="hero-title">LEVEL UP YOUR<br><span class="highlight-outline">COMMUNITY</span><br>EXPERIENCE!</h1>
+                <p class="hero-subtext">Join our vibrant platform connecting seniors, caregivers, and enthusiasts in meaningful daily conversations. Curated by Pam Intun and Alan Frishman.</p>
+                
+                <div class="hero-media-card card-glass">
+                    <div class="media-placeholder gradient-1">
+                        <div class="badge-time badge-glass">09 : 47 : 23 left</div>
+                        <button class="btn-icon top-right">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="19" x2="19" y2="5"></line><polyline points="5 5 19 5 19 19"></polyline></svg>
+                        </button>
+                        <div class="badge-title badge-accent">Featured Talk #01</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="stats-cluster">
+                    <div class="stat-box accent-box">
+                        <h2>40+</h2>
+                        <p>Authenticated hosts available to guide sessions.</p>
+                        <div class="mini-avatars">
+                            <div class="avatar gradient-2"></div>
+                            <div class="avatar gradient-3"></div>
+                            <div class="avatar gradient-4"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-box dark-box">
+                        <h2>250+</h2>
+                        <p>Unique and collectible sessions for community members.</p>
+                    </div>
+
+                    <div class="top-groups-list">
+                        <div class="list-item"><span>(01)</span> Top Groups</div>
+                        <div class="list-item"><span>(02)</span> Trending Topics</div>
+                        <div class="list-item"><span>(03)</span> New Events</div>
+                    </div>
+                </div>
+                <button class="btn btn-outline" style="margin-top: 1.5rem;">Learn more</button>
+            </div>
+        </section>
+
+        <section id="top-communities" class="section-layout">
+            <div class="section-header">
+                <h2 class="section-title">TOP COMMUNITIES</h2>
+                <p class="section-desc">Find the best active groups of recent days and get to know their discussions. This chart is updated online.</p>
+                <div class="faq-badge">
+                    <span class="badge-glass">FAQ</span> What's the metric?
+                </div>
+            </div>
+
+            <div class="communities-card card-glass">
+                <div class="communities-grid" id="communities-grid">
+                    <div class="community-item"><div class="avatar gradient-2"></div><span class="name">Creative Arts</span><span class="count">(1)</span></div>
+                    <div class="community-item"><div class="avatar gradient-3"></div><span class="name">Senior Tech</span><span class="count">(2)</span></div>
+                    <div class="community-item"><div class="avatar gradient-4"></div><span class="name">Garden Hub</span><span class="count">(3)</span></div>
+                    <div class="community-item"><div class="avatar gradient-1"></div><span class="name">Book Club</span><span class="count">(4)</span></div>
+                    <div class="community-item"><div class="avatar gradient-3"></div><span class="name">Wellness & Yoga</span><span class="count">(5)</span></div>
+                    <div class="community-item"><div class="avatar gradient-2"></div><span class="name">Local Hikers</span><span class="count">(6)</span></div>
+                    <div class="community-item"><div class="avatar gradient-1"></div><span class="name">Cooking Pros</span><span class="count">(7)</span></div>
+                    <div class="community-item"><div class="avatar gradient-4"></div><span class="name">Caregiver Support</span><span class="count">(8)</span></div>
+                </div>
+                <div class="communities-footer">
+                    <button class="btn btn-accent full-width-btn">See full chart</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta" class="section-layout">
+            <div class="cta-card card-glass">
+                <div class="cta-content">
+                    <h2 class="cta-title">BECOME A <span class="highlight-pill">MEMBER!</span></h2>
+                    <p>If you would like to join our highly secure online platform under the supervision of community leaders and present your ideas, start now.</p>
+                </div>
+                <div class="cta-actions">
+                    <div class="circular-text-badge">
+                        <svg viewBox="0 0 100 100" width="80" height="80">
+                            <path id="circlePath" d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" fill="transparent" />
+                            <text><textPath href="#circlePath" startOffset="0%">• BECOME A MEMBER • BECOME A MEMBER</textPath></text>
+                        </svg>
+                        <div class="center-arrow">↗</div>
+                    </div>
+                    <div class="btn-group">
+                        <button class="btn btn-outline">Learn more</button>
+                        <button class="btn btn-dark trigger-modal">Let's connect</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="trending" class="section-layout">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">TODAY'S<br>TRENDING</h2>
+                </div>
+                <p class="section-desc">In the recent 24 hours, the most activities and engagements have been on these items.</p>
+                <div class="faq-badge">
+                    <span class="badge-glass">FAQ</span> What's the metric for trending?
+                </div>
+            </div>
+
+            <div class="trending-grid">
+                <div class="card-glass trending-card large-card">
+                    <div class="media-placeholder gradient-3">
+                        <div class="badge-time badge-glass">14 : 38 : 07</div>
+                        <button class="btn-icon top-right">↗</button>
+                        <div class="card-info bottom-info">
+                            <div class="author">
+                                <div class="avatar gradient-2 mini"></div>
+                                <div>
+                                    <span class="author-name">Sarah Jenkins</span>
+                                    <span class="post-title">Mindful Mornings #13</span>
+                                </div>
+                            </div>
+                            <div class="stats">♦ 6.05k</div>
+                        </div>
+                    </div>
+                    <div class="card-text">
+                        <p>Sarah is a guide who can scan her surroundings using perception and emotions... The fact that she makes this beautiful makes her story much more attractive.</p>
+                    </div>
+                </div>
+
+                <div class="center-stack">
+                    <div class="card-glass trending-card small-card">
+                        <div class="media-placeholder gradient-1">
+                            <div class="badge-time badge-glass">01 : 13 : 49</div>
+                            <button class="btn-icon top-right">↗</button>
+                            <div class="card-info bottom-info">
+                                <div class="author">
+                                    <div class="avatar gradient-4 mini"></div>
+                                    <div>
+                                        <span class="author-name">Morgan Wilson</span>
+                                        <span class="post-title">Tech Talk #01</span>
+                                    </div>
+                                </div>
+                                <div class="stats">♦ 12.0k</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-glass trending-card small-card">
+                        <div class="media-placeholder gradient-4">
+                            <div class="badge-time badge-dark">20 : 33 : 58</div>
+                            <button class="btn-icon top-right">↗</button>
+                            <div class="card-info bottom-info">
+                                <div class="author">
+                                    <div class="avatar gradient-2 mini"></div>
+                                    <div>
+                                        <span class="author-name">Simon Aleximov</span>
+                                        <span class="post-title">History Hour</span>
+                                    </div>
+                                </div>
+                                <div class="stats">♦ 4.25k</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accent-tall-card">
+                    <div class="badge-accent mini-badge">2 New Items</div>
+                    <h2 class="accent-title">More<br>similar<br>items</h2>
+                    <div class="star-shape">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="var(--dark)"><path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z"/></svg>
+                    </div>
+                    <button class="btn-icon float-bottom-right">
+                       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 22H22L12 2Z" fill="var(--dark)"/>
+                    <path d="M12 10L6 22H18L12 10Z" fill="var(--bg)"/>
+                </svg>
+                CommunityHub
+            </div>
+            <p>© 2026, CommunityHub All rights reserved.</p>
+            <button class="btn btn-dark" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">Page upper ^</button>
+        </footer>
+    </main>
+
+    <div id="join-modal" class="modal-overlay">
+        <div class="modal-content card-glass">
+            <button class="close-modal">&times;</button>
+            <h2>Join the Community</h2>
+            <p>Enter your email to get started and unlock all features.</p>
+            <form id="join-form" onsubmit="event.preventDefault(); alert('Subscribed!'); document.getElementById('join-modal').classList.remove('active');">
+                <input type="email" placeholder="hello@example.com" required style="width: 100%; padding: 1rem; margin: 1rem 0; border-radius: 50px; border: 1px solid #ddd;">
+                <button type="submit" class="btn btn-accent" style="width: 100%;">Let's Go</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
